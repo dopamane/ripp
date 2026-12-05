@@ -24,6 +24,7 @@ library
   exposed-modules:  Ripp
   build-depends:
     base < 5,
+    bytestring,
     prettyprinter,
     rap
 
