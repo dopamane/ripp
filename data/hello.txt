@@ -1,0 +1,3 @@
+RIFF WAVE
+  fmt  16
+  data 31596
