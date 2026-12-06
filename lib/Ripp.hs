@@ -1,3 +1,4 @@
+-- | riff prettyprinter
 module Ripp (ripp) where
 
 import qualified Data.ByteString.Lazy as BS
