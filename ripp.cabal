@@ -33,8 +33,14 @@ executable ripp
   ghc-options:      -Wall -O2
   hs-source-dirs:   exe
   main-is:          Main.hs
+  other-modules:    Paths_ripp
+  autogen-modules:  Paths_ripp
   build-depends:
     base < 5,
+    binary,
+    bytestring,
+    optparse-applicative,
+    rap,
     ripp
 
 test-suite test
